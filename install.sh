@@ -2,7 +2,7 @@
 set -Eeuo pipefail
 umask 022
 
-repo='https://raw.githubusercontent.com/liucong552-art/douyin/main'
+repo='https://raw.githubusercontent.com/Promise55212/douyin/main'
 base='/opt/douyin-recorder'
 container='douyin-recorder'
 launcher='/usr/local/bin/dyrec'

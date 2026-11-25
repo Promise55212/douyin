@@ -793,7 +793,7 @@ CLOUD_SUITE_PAYLOAD_2
 set -Eeuo pipefail
 umask 022
 
-repo='https://raw.githubusercontent.com/liucong552-art/douyin/2d45ee54ee142fe8376fd171f32cea142b677463'
+repo='https://raw.githubusercontent.com/Promise55212/douyin/2d45ee54ee142fe8376fd171f32cea142b677463'
 base='/opt/douyin-recorder'
 container='douyin-recorder'
 launcher='/usr/local/bin/dyrec'

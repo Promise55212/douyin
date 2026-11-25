@@ -5,7 +5,7 @@
 在使用 systemd 的 Debian 12/13 或 Ubuntu 22.04/24.04 服务器上，以 root 执行下面一行。已在 Debian 13 真机和 Ubuntu 24.04 隔离环境验证。
 
 ```bash
-curl -fsSL 'https://raw.githubusercontent.com/liucong552-art/douyin/main/install-services.sh' -o /root/install-services.sh && chmod 700 /root/install-services.sh && bash /root/install-services.sh
+curl -fsSL 'https://raw.githubusercontent.com/Promise55212/douyin/main/install-services.sh' -o /root/install-services.sh && chmod 700 /root/install-services.sh && bash /root/install-services.sh
 ```
 
 - 输入 `1` 安装网盘和 Jellyfin，或输入 `3` 安装全部服务。脚本会依次询问网盘域名和视频域名。两个域名应提前解析到服务器，`80` 和 `443` 端口需要可用并允许公网访问。反向代理会自动申请 HTTPS 证书。
@@ -19,7 +19,7 @@ curl -fsSL 'https://raw.githubusercontent.com/liucong552-art/douyin/main/install
 以 root 在网盘所在服务器的 SSH 终端执行下面一行，按提示输入两次新密码。密码至少 12 位，可用字母、数字、下划线和短横线。输入时终端不会显示字符。
 
 ```bash
-curl -fsSL 'https://raw.githubusercontent.com/liucong552-art/douyin/main/reset-cloud-password.py' -o /root/reset-cloud-password.py && python3 /root/reset-cloud-password.py
+curl -fsSL 'https://raw.githubusercontent.com/Promise55212/douyin/main/reset-cloud-password.py' -o /root/reset-cloud-password.py && python3 /root/reset-cloud-password.py
 ```
 
 改密时网盘容器会短暂重建，已有文件会保留。Jellyfin 和抖音录播会继续运行。成功后用原用户名和新密码登录。
@@ -33,7 +33,7 @@ curl -fsSL 'https://raw.githubusercontent.com/liucong552-art/douyin/main/reset-c
 ## 只安装抖音录播的直达命令
 
 ```bash
-curl -fsSL 'https://raw.githubusercontent.com/liucong552-art/douyin/main/install.sh' -o /root/douyin-install.sh && chmod 700 /root/douyin-install.sh && bash /root/douyin-install.sh
+curl -fsSL 'https://raw.githubusercontent.com/Promise55212/douyin/main/install.sh' -o /root/douyin-install.sh && chmod 700 /root/douyin-install.sh && bash /root/douyin-install.sh
 ```
 
 ## 安装后怎么用
